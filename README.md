@@ -70,50 +70,44 @@ npm start
 
 ---
 
-## 🌐 Hosting
+# 🌐 Hosting Platforms
 
 <br>
 
-<table align="center" width="100%">
+<table align="center" width="100%" style="border-collapse: separate; border-spacing: 10px;">
   <tr>
-    <td align="center" width="33%" valign="top">
-      <a href="https://cavirox.com">
-        <b style="font-size: 24px;">☁️ Cavirox Hosting</b>
-      </a>
-      <br><br>
-      <code style="font-size: 14px; padding: 5px 10px; background: #f0f0f0; border-radius: 8px;">Premium Bot Hosting</code>
-      <br><br><br>
-      <a href="https://cavirox.com"><img src="https://img.shields.io/badge/Website-FF6B00?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-      <br>
-      <a href="https://wa.me/201023727053"><img src="https://img.shields.io/badge/Support-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+    <td align="center" width="50%" valign="top">
+      <a href="https://cavirox.com"><b>☁️ Cavirox</b></a><br>
+      <sub>💎 Premium + All-MB RAM</sub>
     </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://katabump.com">
-        <b style="font-size: 24px;">⚡ Katabump</b>
-      </a>
-      <br><br>
-      <code style="font-size: 14px; padding: 5px 10px; background: #f0f0f0; border-radius: 8px;">Free Node.js Hosting</code>
-      <br><br><br>
-      <a href="https://katabump.com"><img src="https://img.shields.io/badge/Website-5865F2?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-      <br>
-      <a href="https://discord.gg/katabump"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
+    <td align="center" width="50%" valign="top">
+      <a href="https://katabump.com"><b>⚡ Katabump</b></a><br>
+      <sub>🆓 Free + 300MB RAM</sub>
     </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://bot-hosting.net">
-        <b style="font-size: 24px;">🚀 Bot Hosting</b>
-      </a>
-      <br><br>
-      <code style="font-size: 14px; padding: 5px 10px; background: #f0f0f0; border-radius: 8px;">Free & Premium Bot Hosting</code>
-      <br><br><br>
-      <a href="https://bot-hosting.net"><img src="https://img.shields.io/badge/Website-00A8FF?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-      <br>
-      <a href="https://discord.gg/bothosting"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://wispbyte.com"><b>🫯 Wispbyte</b></a><br>
+      <sub>🆓 Free + 500MB RAM</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://botkeep.cloud"><b>👾 Enzonic</b></a><br>
+      <sub>🆓 Free + 500MB RAM</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://bot-hosting.net"><b>🚀 Bot Hosting</b></a><br>
+      <sub>🆓 Free + 1GB RAM</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="https://botkeep.cloud"><b>🦾 Botkeep Cloud</b></a><br>
+      <sub>🆓 Free + 500MB RAM</sub>
     </td>
   </tr>
 </table>
 
 <br>
-
 ---
 
 
