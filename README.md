@@ -91,7 +91,7 @@ npm start
       <sub>🆓 Free + 500MB RAM</sub>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://botkeep.cloud"><b>👾 Enzonic</b></a><br>
+      <a href="https://enzonic.com"><b>👾 Enzonic</b></a><br>
       <sub>🆓 Free + 500MB RAM</sub>
     </td>
   </tr>
