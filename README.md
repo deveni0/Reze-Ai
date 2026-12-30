@@ -101,7 +101,7 @@ npm start
       <sub>🆓 Free + 1GB RAM</sub>
     </td>
     <td align="center" width="50%" valign="top">
-      <a href="https://botkeep.cloud"><b>🦾 Botkeep Cloud</b></a><br>
+      <a href="https://torchlite.host"><b>🦾 Torchlite</b></a><br>
       <sub>🆓 Free + 500MB RAM</sub>
     </td>
   </tr>
