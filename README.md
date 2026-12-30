@@ -70,7 +70,7 @@ npm start
 
 ---
 
-# 🌐 Hosting Platforms
+## 🌐 Hosting
 
 <br>
 
