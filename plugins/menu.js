@@ -116,14 +116,14 @@ _↳ اختار قسم من القائمة عشان يبعتلك اوامر ال
           {
             name: "single_select",
             params: {
-              title: "الاوامر",
+              title: " ",
               sections: sections,
             },
           },
           {
             name: "cta_url",
             params: {
-              display_text: "القناة",
+              display_text: " ",
               url: "https://whatsapp.com/channel/0029VaQim2bAu3aPsRVaDq3v",
               merchant_url: "https://whatsapp.com/channel/0029VaQim2bAu3aPsRVaDq3v",
             },

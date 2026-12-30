@@ -6,12 +6,30 @@ import axios from "axios";
 import FormData from 'form-data';
 import { fileTypeFromBuffer } from "file-type";
 import * as cheerio from "cheerio";
+import { StorageFiles } from "repossess";
 
 const execAsync = promisify(exec);
-const tmp = path.join(process.cwd(), "tmp");
+const tmp = path.join(process.cwd(), "tmp/");
 
 if (!fs.existsSync(tmp)) fs.mkdirSync(tmp, { recursive: true });
 
+/* GITHUB - Repossess */
+const storage = new StorageFiles("owner/repo", {
+  token: "ghp_Aw.......", // GitHub -> Developer settings -> Generation token 
+  cache: false, // no cache
+  storage: "json", // or sqlite 
+});
+
+/* ========== Upload TO GitHub ========= */
+async function UploadToGithub(buffer) {
+const { ext } = await fileTypeFromBuffer(buffer);
+const tmp = await storage.upload("files", {
+  buffer,
+  namefile: `${new Date()}.${ext}`,
+  tmp: true,
+});
+
+}
 
 /* ========== GIF TO MP4 ========= */
 
@@ -142,9 +160,12 @@ async function WebpToMp4(input) {
   return videoUrl;
 }
 
+
+
 export { 
   uploadToQuax, 
   uploadTmpfiles, 
+  UploadToGithub,
   AiChat, 
   gifToMp4,
   WebpToMp4
